@@ -1,0 +1,14 @@
+build/
+.vscode/
+*.user
+*.sln
+*.vcxproj
+*.vcxproj.filters
+*.vcxproj.user
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.dylib
+*.log
